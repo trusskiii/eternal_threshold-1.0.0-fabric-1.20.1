@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_quantum_synth",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:plasma_core"
+    },
+    "title": {
+      "text": "Плазма и антиматерия"
+    },
+    "description": {
+      "text": "Постройте крио-ячейки, одолейте Плазменного Серафима и соберите Плазменный клинок."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 3400
+  }
+}

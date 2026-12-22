@@ -1,0 +1,27 @@
+{
+  "feature": "eternal_threshold:structure_void_mithril_citadel",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 26
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 58
+        },
+        "max_inclusive": {
+          "absolute": 96
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

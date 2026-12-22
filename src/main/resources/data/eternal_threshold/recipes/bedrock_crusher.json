@@ -1,0 +1,39 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "60 000 ЭЭ",
+  "craft_time_ticks": 600,
+  "pattern": [
+    " ABA ",
+    "CDEDC",
+    "  F  ",
+    "  F  ",
+    "  G  "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "C": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "D": {
+      "item": "eternal_threshold:ashen_core"
+    },
+    "E": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "G": {
+      "item": "eternal_threshold:brass_gear"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_crusher",
+    "count": 1
+  }
+}

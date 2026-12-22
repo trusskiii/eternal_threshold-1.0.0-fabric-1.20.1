@@ -1,0 +1,30 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "1 100 MP",
+  "craft_time_ticks": 180,
+  "pattern": [
+    "    A",
+    "   AB",
+    "  C  ",
+    " A   ",
+    "D    "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:storm_cobalt_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:fossil_shard"
+    },
+    "C": {
+      "item": "eternal_threshold:bone_ingot"
+    },
+    "D": {
+      "item": "eternal_threshold:steel_plate"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:cobalt_spear",
+    "count": 1
+  }
+}

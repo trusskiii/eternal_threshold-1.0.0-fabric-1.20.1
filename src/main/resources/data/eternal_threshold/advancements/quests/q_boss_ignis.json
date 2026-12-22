@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_steam_turbine",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:ashen_core"
+    },
+    "title": {
+      "text": "Пепел Архимага"
+    },
+    "description": {
+      "text": "Сразитесь с Игнисом под Куполом Углей и заберите Ядро пепла."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1800
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "400 000 EU + 120 000 MP",
+  "craft_time_ticks": 600,
+  "pattern": [
+    "   A   ",
+    "  BCB  ",
+    "  DED  ",
+    "   F   ",
+    "   E   ",
+    "   D   ",
+    "   E   "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:celestial_gold_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:solar_aurichalcum_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "D": {
+      "item": "eternal_threshold:astral_chronite_ingot"
+    },
+    "E": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "F": {
+      "item": "eternal_threshold:void_mithril_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:apotheosis_staff",
+    "count": 1
+  }
+}

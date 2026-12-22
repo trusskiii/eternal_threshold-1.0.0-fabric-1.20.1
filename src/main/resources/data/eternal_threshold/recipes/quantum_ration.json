@@ -1,0 +1,33 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "18 000 ЭЭ",
+  "craft_time_ticks": 300,
+  "pattern": [
+    "     ",
+    "  A  ",
+    " BCD ",
+    "  E  ",
+    "     "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:aether_bread"
+    },
+    "B": {
+      "item": "eternal_threshold:lunar_tea"
+    },
+    "C": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "D": {
+      "item": "eternal_threshold:dragon_steak"
+    },
+    "E": {
+      "item": "eternal_threshold:frost_tart"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:quantum_ration",
+    "count": 4
+  }
+}

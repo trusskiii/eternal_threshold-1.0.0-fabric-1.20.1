@@ -1,0 +1,33 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "5 000 EU",
+  "craft_time_ticks": 300,
+  "pattern": [
+    "  A  ",
+    " BCB ",
+    "  B  ",
+    "  D  ",
+    "  E  "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:plasma_core"
+    },
+    "B": {
+      "item": "eternal_threshold:void_mithril_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:silicon_wafer"
+    },
+    "D": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "E": {
+      "item": "eternal_threshold:quantum_circuit"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:mithril_staff",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "400 ЭЭ",
+  "craft_time_ticks": 80,
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:aether_shard"
+    },
+    "B": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:brass_gear",
+    "count": 4
+  }
+}

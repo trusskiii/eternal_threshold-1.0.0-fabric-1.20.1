@@ -1,0 +1,41 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "1 000 000 ЭЭ + 250 000 MP",
+  "craft_time_ticks": 1800,
+  "pattern": [
+    "   A   ",
+    "  BCB  ",
+    "  CDC  ",
+    " AEFEG ",
+    "  BCB  ",
+    "   G   ",
+    "   B   "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:god_tear"
+    },
+    "B": {
+      "item": "minecraft:bedrock"
+    },
+    "C": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "D": {
+      "item": "eternal_threshold:pantheon_seal"
+    },
+    "E": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "F": {
+      "item": "eternal_threshold:devil_scythe"
+    },
+    "G": {
+      "item": "eternal_threshold:devil_heart"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:eternity_greatsword",
+    "count": 1
+  }
+}

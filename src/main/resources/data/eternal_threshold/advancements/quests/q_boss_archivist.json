@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_chronos",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:mirror_key"
+    },
+    "title": {
+      "text": "Архивы Вечности"
+    },
+    "description": {
+      "text": "Завершите четвёртый акт победой над Архивариусом Эфира и получите Зеркальный ключ."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 3200
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_astral",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:frost_heart"
+    },
+    "title": {
+      "text": "Ледяной Алтарь Борея"
+    },
+    "description": {
+      "text": "Поднимитесь на Замёрзший Пик и одолейте Ледяного Титана Борея ради Ледяного сердца."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1450
+  }
+}

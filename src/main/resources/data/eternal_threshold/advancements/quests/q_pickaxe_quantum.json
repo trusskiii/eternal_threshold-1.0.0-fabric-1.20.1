@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_ore_titanium",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:quantum_hammer"
+    },
+    "title": {
+      "text": "Квантовая добыча"
+    },
+    "description": {
+      "text": "Расколите Квантовую кремниевую руду и соберите Квантовую кирку с Квантовым молотом."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1100
+  }
+}

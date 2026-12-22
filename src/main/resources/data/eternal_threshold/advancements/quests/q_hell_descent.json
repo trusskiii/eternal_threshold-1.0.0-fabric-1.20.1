@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_arbiter",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "title": {
+      "text": "Спуск в Геенну Огненную"
+    },
+    "description": {
+      "text": "Откройте нижние врата и доберитесь до обсидианового трона."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 4500
+  }
+}

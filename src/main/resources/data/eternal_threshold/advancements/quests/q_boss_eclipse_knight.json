@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_mirror_archon",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:eclipse_crest"
+    },
+    "title": {
+      "text": "Дуэль на Чёрном Зеркале"
+    },
+    "description": {
+      "text": "Сразите Рыцаря Затмения в Зеркальном Лабиринте и заберите Герб Затмения."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 4200
+  }
+}

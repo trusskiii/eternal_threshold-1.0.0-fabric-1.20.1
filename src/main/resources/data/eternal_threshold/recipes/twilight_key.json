@@ -1,0 +1,30 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "2 400 MP",
+  "craft_time_ticks": 240,
+  "pattern": [
+    "  A  ",
+    " BCB ",
+    "  B  ",
+    "  D  ",
+    "  BA "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:aether_shard"
+    },
+    "B": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "C": {
+      "item": "minecraft:nether_star"
+    },
+    "D": {
+      "item": "eternal_threshold:brass_gear"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:twilight_key",
+    "count": 1
+  }
+}

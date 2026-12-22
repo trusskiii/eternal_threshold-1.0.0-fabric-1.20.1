@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_runic_table",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:twilight_key"
+    },
+    "title": {
+      "text": "Падение Первородного Голема"
+    },
+    "description": {
+      "text": "Пробудите стража на Обелиске Первого Круга и заберите Ключ Сумрака."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 600
+  }
+}

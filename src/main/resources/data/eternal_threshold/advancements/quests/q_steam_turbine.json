@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_ashen_entry",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:brass_gear"
+    },
+    "title": {
+      "text": "Турбина на 12 000 ЭЭ/т"
+    },
+    "description": {
+      "text": "Соедините магию и пар для питания продвинутых машин."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1300
+  }
+}

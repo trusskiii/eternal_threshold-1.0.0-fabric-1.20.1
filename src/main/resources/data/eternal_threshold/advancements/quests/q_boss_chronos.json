@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_bedrock_crusher",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "title": {
+      "text": "Поломка Хроноса"
+    },
+    "description": {
+      "text": "Уничтожьте Автоматона Хроноса в реакторной сфере."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 3000
+  }
+}

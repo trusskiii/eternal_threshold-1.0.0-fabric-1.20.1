@@ -1,0 +1,25 @@
+{
+  "type": "eternal_threshold:alchemy_brewing",
+  "energy_cost": "950 MP",
+  "craft_time_ticks": 160,
+  "pattern": [
+    "  A",
+    " AB",
+    "C  "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:crimson_soul_gem"
+    },
+    "B": {
+      "item": "eternal_threshold:titan_blood"
+    },
+    "C": {
+      "item": "eternal_threshold:bone_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:crimson_dagger",
+    "count": 1
+  }
+}

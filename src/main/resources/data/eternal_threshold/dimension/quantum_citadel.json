@@ -1,0 +1,11 @@
+{
+  "type": "eternal_threshold:quantum_citadel",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:end",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:end_highlands"
+    }
+  }
+}

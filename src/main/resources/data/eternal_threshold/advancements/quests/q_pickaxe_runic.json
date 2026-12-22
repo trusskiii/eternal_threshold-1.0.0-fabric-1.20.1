@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_ore_aether",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:runic_iron_ingot"
+    },
+    "title": {
+      "text": "Закалка Рунного железа"
+    },
+    "description": {
+      "text": "Разыщите Рунную железную руду в Сумеречных лесах и соберите Рунную кирку и топор."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 520
+  }
+}

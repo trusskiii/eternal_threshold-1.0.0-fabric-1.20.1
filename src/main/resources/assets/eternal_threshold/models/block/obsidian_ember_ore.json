@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "eternal_threshold:block/obsidian_ember_ore"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "120 000 EU + 30 000 MP",
+  "craft_time_ticks": 440,
+  "pattern": [
+    "     A ",
+    "    BC ",
+    "   CA  ",
+    "  DB   ",
+    " CE    ",
+    "F      ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:crimson_soul_gem"
+    },
+    "B": {
+      "item": "eternal_threshold:ember_ruby"
+    },
+    "C": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "D": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "E": {
+      "item": "eternal_threshold:void_mithril_ingot"
+    },
+    "F": {
+      "item": "eternal_threshold:astral_chronite_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:calamity_blade",
+    "count": 1
+  }
+}

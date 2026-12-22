@@ -1,0 +1,25 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "0 EU",
+  "craft_time_ticks": 40,
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:aether_shard"
+    },
+    "B": {
+      "item": "eternal_threshold:soul_parchment"
+    },
+    "C": {
+      "item": "eternal_threshold:dragon_scale"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:quest_book",
+    "count": 1
+  }
+}

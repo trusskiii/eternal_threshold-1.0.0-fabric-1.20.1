@@ -1,0 +1,29 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "180 000 ЭЭ + 45 000 MP",
+  "craft_time_ticks": 760,
+  "pattern": [
+    "       ",
+    " ABCBA ",
+    " B   B ",
+    " A   A ",
+    " B   B ",
+    " A   A ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:bedrock"
+    },
+    "B": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:singularity_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_leggings",
+    "count": 1
+  }
+}

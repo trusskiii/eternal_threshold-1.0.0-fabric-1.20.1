@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_devil_scythe",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:god_tear"
+    },
+    "title": {
+      "text": "Падение Архитектора Света"
+    },
+    "description": {
+      "text": "Взойдите в Высшие Небеса и сразите Бога Элохима в 4 фазах."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 15000
+  }
+}

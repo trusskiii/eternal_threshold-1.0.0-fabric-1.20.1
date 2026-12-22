@@ -1,0 +1,28 @@
+{
+  "type": "eternal_threshold:alchemy_brewing",
+  "energy_cost": "380 MP",
+  "craft_time_ticks": 120,
+  "pattern": [
+    "AAB",
+    " CA",
+    "D  "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:verdant_jade"
+    },
+    "B": {
+      "item": "eternal_threshold:twilight_crystal"
+    },
+    "C": {
+      "item": "eternal_threshold:runic_iron_ingot"
+    },
+    "D": {
+      "item": "eternal_threshold:elder_rune"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:jade_scythe",
+    "count": 1
+  }
+}

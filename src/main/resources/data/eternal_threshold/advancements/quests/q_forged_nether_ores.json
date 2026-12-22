@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_structures_scout",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:ember_ruby"
+    },
+    "title": {
+      "text": "Недра Незера: рубины и души"
+    },
+    "description": {
+      "text": "Вскройте Пепельную Плавильню и Катакомбы Багровых Душ ради рубинов, самоцветов душ и тяжёлых молотов."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 850
+  }
+}

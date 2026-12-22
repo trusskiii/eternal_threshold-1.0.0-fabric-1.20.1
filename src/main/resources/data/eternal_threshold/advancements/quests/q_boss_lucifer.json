@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_hell_descent",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:devil_heart"
+    },
+    "title": {
+      "text": "Свержение Дьявола"
+    },
+    "description": {
+      "text": "Победите Люцифера в 3 фазах боя и вырвите Сердце Дьявола."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 9000
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_ender_dragon",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:starlight_shard"
+    },
+    "title": {
+      "text": "Картограф древних структур"
+    },
+    "description": {
+      "text": "Отыщите Эфирное Святилище, Обсерваторию Звёзд и Метеоритный кратер, чтобы забрать первые осколки и чертежи."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 420
+  }
+}

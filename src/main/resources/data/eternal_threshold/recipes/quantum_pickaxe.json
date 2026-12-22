@@ -1,0 +1,25 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "800 EU",
+  "craft_time_ticks": 120,
+  "pattern": [
+    "ABA",
+    " C ",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:silicon_wafer"
+    },
+    "B": {
+      "item": "eternal_threshold:plasma_core"
+    },
+    "C": {
+      "item": "eternal_threshold:ashen_titanium_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:quantum_pickaxe",
+    "count": 1
+  }
+}

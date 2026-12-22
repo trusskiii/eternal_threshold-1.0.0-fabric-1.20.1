@@ -1,0 +1,38 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "240 000 ЭЭ + 60 000 MP",
+  "craft_time_ticks": 900,
+  "pattern": [
+    "       ",
+    " ABCBA ",
+    "   D   ",
+    "   E   ",
+    "   F   ",
+    "   A   ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "B": {
+      "item": "minecraft:bedrock"
+    },
+    "C": {
+      "item": "eternal_threshold:eternity_processor"
+    },
+    "D": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "E": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "F": {
+      "item": "eternal_threshold:steel_plate"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_pickaxe",
+    "count": 1
+  }
+}

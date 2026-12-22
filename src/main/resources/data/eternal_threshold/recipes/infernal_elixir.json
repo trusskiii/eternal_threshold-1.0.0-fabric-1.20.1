@@ -1,0 +1,28 @@
+{
+  "type": "eternal_threshold:alchemy_brewing",
+  "energy_cost": "320 MP",
+  "craft_time_ticks": 240,
+  "pattern": [
+    " A ",
+    "BCB",
+    " D "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:ashen_core"
+    },
+    "B": {
+      "item": "eternal_threshold:titan_blood"
+    },
+    "C": {
+      "item": "eternal_threshold:lunar_tea"
+    },
+    "D": {
+      "item": "eternal_threshold:aether_shard"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:infernal_elixir",
+    "count": 2
+  }
+}

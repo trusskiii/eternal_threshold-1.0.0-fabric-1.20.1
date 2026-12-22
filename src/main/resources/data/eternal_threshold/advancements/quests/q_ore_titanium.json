@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_bow_twilight",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:phoenix_feather"
+    },
+    "title": {
+      "text": "Титан Пепельного Разлома"
+    },
+    "description": {
+      "text": "Спуститесь к вулканическим жилам Пепельного титана и создайте огнестойкий набор."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 780
+  }
+}

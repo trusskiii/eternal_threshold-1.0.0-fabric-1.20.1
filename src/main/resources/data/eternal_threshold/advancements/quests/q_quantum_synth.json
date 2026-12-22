@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_bone_leviathan",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "title": {
+      "text": "Квантовый синтезатор"
+    },
+    "description": {
+      "text": "В Квантовой Цитадели соберите синтезатор, способный сжимать материю в сингулярность."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2400
+  }
+}

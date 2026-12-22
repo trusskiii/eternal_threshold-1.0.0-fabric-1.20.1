@@ -1,0 +1,25 @@
+{
+  "type": "eternal_threshold:alchemy_brewing",
+  "energy_cost": "800 MP",
+  "craft_time_ticks": 200,
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:moon_silver"
+    },
+    "B": {
+      "item": "eternal_threshold:aether_shard"
+    },
+    "C": {
+      "item": "eternal_threshold:runic_alloy"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:runic_essence",
+    "count": 3
+  }
+}

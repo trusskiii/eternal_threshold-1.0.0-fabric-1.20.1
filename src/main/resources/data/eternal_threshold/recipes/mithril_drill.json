@@ -1,0 +1,36 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "4 200 EU",
+  "craft_time_ticks": 280,
+  "pattern": [
+    "  A  ",
+    " ABA ",
+    " CDC ",
+    "  E  ",
+    "  F  "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:void_mithril_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:plasma_core"
+    },
+    "C": {
+      "item": "eternal_threshold:silicon_wafer"
+    },
+    "D": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "E": {
+      "item": "eternal_threshold:ashen_titanium_ingot"
+    },
+    "F": {
+      "item": "eternal_threshold:steel_plate"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:mithril_drill",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "42 000 ЭЭ",
+  "craft_time_ticks": 560,
+  "pattern": [
+    "  A  ",
+    " BCB ",
+    "A D A",
+    " ECE ",
+    "  A  "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:cryo_cell"
+    },
+    "B": {
+      "item": "eternal_threshold:silicon_wafer"
+    },
+    "C": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "D": {
+      "item": "eternal_threshold:ashen_core"
+    },
+    "E": {
+      "item": "eternal_threshold:copper_coil"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:plasma_core",
+    "count": 1
+  }
+}

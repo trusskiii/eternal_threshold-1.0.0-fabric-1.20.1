@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_silvara",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "title": {
+      "text": "Охота на Астрального Ловца"
+    },
+    "description": {
+      "text": "На крыше обсерватории расправьтесь со звёздным хищником."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1100
+  }
+}

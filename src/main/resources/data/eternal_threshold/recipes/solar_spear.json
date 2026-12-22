@@ -1,0 +1,30 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "6 200 EU",
+  "craft_time_ticks": 320,
+  "pattern": [
+    "    A",
+    "   AB",
+    "  C  ",
+    " A   ",
+    "D    "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:solar_aurichalcum_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:mirror_quartz"
+    },
+    "C": {
+      "item": "eternal_threshold:mirror_shard"
+    },
+    "D": {
+      "item": "eternal_threshold:void_mithril_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:solar_spear",
+    "count": 1
+  }
+}

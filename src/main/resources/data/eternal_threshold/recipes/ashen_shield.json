@@ -1,0 +1,28 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "240 EU",
+  "craft_time_ticks": 160,
+  "pattern": [
+    "ABA",
+    "ACA",
+    " D "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:steel_plate"
+    },
+    "B": {
+      "item": "eternal_threshold:ashen_core"
+    },
+    "C": {
+      "item": "eternal_threshold:brass_gear"
+    },
+    "D": {
+      "item": "eternal_threshold:runic_alloy"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:ashen_shield",
+    "count": 1
+  }
+}

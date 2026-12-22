@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_bedrock_forge",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:void_core"
+    },
+    "title": {
+      "text": "Алтарь Бездны"
+    },
+    "description": {
+      "text": "Постройте Алтарь Бездны, вложите Сингулярное ядро и Сердце Края, чтобы призвать Пожирателя Бездны."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 4400
+  }
+}

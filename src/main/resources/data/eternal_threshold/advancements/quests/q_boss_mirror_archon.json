@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_archivist",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:illusion_prism"
+    },
+    "title": {
+      "text": "Зеркальный Алтарь"
+    },
+    "description": {
+      "text": "Войдите в Зеркальный Лабиринт, установите Зеркальный Алтарь и одолейте Архонта Зеркал."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 3800
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_bone_leviathan",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:plague_ichor"
+    },
+    "title": {
+      "text": "Склеп Чумного Оракула"
+    },
+    "description": {
+      "text": "В Костяной Пустоши очистите Алтарь Заражённого Купола от Оракула Мора."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2600
+  }
+}

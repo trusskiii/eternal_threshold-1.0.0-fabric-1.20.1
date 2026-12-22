@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_ender_dragon",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:aether_bread"
+    },
+    "title": {
+      "text": "Союз со Старейшиной и Кузнецом"
+    },
+    "description": {
+      "text": "Поговорите со Старейшиной Корсаром и Кузнецом Торином, чтобы открыть базовую торговлю и сталь."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 300
+  }
+}

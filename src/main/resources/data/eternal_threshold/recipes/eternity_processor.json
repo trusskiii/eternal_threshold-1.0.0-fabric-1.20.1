@@ -1,0 +1,41 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "210 000 ЭЭ + 50 000 MP",
+  "craft_time_ticks": 840,
+  "pattern": [
+    "       ",
+    "  ABA  ",
+    " C D C ",
+    "  EFE  ",
+    "  GBG  ",
+    "       ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:silicon_wafer"
+    },
+    "B": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "D": {
+      "item": "eternal_threshold:antimatter_vial"
+    },
+    "E": {
+      "item": "eternal_threshold:grav_capacitor"
+    },
+    "F": {
+      "item": "minecraft:bedrock"
+    },
+    "G": {
+      "item": "eternal_threshold:plasma_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:eternity_processor",
+    "count": 1
+  }
+}

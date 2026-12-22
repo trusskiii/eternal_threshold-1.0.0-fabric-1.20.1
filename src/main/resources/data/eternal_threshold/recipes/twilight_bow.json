@@ -1,0 +1,25 @@
+{
+  "type": "eternal_threshold:alchemy_brewing",
+  "energy_cost": "250 MP",
+  "craft_time_ticks": 100,
+  "pattern": [
+    " AB",
+    "C B",
+    " AB"
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:twilight_crystal"
+    },
+    "B": {
+      "item": "eternal_threshold:runic_essence"
+    },
+    "C": {
+      "item": "eternal_threshold:runic_iron_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:twilight_bow",
+    "count": 1
+  }
+}

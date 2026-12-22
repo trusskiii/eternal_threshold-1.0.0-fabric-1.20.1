@@ -1,0 +1,28 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "50 000 EU + 25 000 MP",
+  "craft_time_ticks": 240,
+  "pattern": [
+    "ABA",
+    "CDC",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:celestial_gold_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "D": {
+      "item": "eternal_threshold:mirror_pickaxe"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:apotheosis_pickaxe",
+    "count": 1
+  }
+}

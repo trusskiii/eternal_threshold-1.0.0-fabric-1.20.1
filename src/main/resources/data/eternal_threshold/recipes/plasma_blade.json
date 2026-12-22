@@ -1,0 +1,36 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "58 000 ЭЭ",
+  "craft_time_ticks": 640,
+  "pattern": [
+    "   A ",
+    "  BC ",
+    " DA  ",
+    " E   ",
+    "F    "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:plasma_core"
+    },
+    "B": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "C": {
+      "item": "eternal_threshold:antimatter_vial"
+    },
+    "D": {
+      "item": "eternal_threshold:steel_plate"
+    },
+    "E": {
+      "item": "eternal_threshold:grav_capacitor"
+    },
+    "F": {
+      "item": "eternal_threshold:runic_alloy"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:plasma_blade",
+    "count": 1
+  }
+}

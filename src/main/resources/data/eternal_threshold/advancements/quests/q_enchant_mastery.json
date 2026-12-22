@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_alchemy_cauldron",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:enchant_tome"
+    },
+    "title": {
+      "text": "Запретные чары Верона"
+    },
+    "description": {
+      "text": "Добудьте Фолиант Запретных Чар у Архимага Верона и наложите первые кастомные чары."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 950
+  }
+}

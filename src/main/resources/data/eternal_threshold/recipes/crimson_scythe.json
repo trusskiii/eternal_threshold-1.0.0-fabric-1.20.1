@@ -1,0 +1,30 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "1 600 MP",
+  "craft_time_ticks": 240,
+  "pattern": [
+    " AAA ",
+    "   BA",
+    "  C  ",
+    " C   ",
+    "D    "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:crimson_soul_gem"
+    },
+    "B": {
+      "item": "eternal_threshold:titan_blood"
+    },
+    "C": {
+      "item": "eternal_threshold:bone_ingot"
+    },
+    "D": {
+      "item": "eternal_threshold:runic_alloy"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:crimson_scythe",
+    "count": 1
+  }
+}

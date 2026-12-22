@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_bedrock_armor",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:pantheon_seal"
+    },
+    "title": {
+      "text": "Суд Пантеона"
+    },
+    "description": {
+      "text": "Пройдите испытание Судьи на Алтаре Весов и получите Печать Двойного Предела."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 5500
+  }
+}

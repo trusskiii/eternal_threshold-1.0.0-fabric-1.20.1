@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_golem",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:moon_silver"
+    },
+    "title": {
+      "text": "Врата вечных сумерек"
+    },
+    "description": {
+      "text": "Сложите рамку портала из мохового камня и активируйте её Ключом Сумрака."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 500
+  }
+}

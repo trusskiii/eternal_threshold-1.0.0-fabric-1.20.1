@@ -1,0 +1,33 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "900 MP",
+  "craft_time_ticks": 180,
+  "pattern": [
+    "  A  ",
+    " ABA ",
+    "  C  ",
+    " DBD ",
+    "  E  "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:ember_ruby"
+    },
+    "B": {
+      "item": "eternal_threshold:ashen_titanium_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:ashen_core"
+    },
+    "D": {
+      "item": "eternal_threshold:steel_plate"
+    },
+    "E": {
+      "item": "eternal_threshold:runic_alloy"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:ember_greatsword",
+    "count": 1
+  }
+}

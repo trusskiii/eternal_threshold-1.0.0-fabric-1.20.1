@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_steam_turbine",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:copper_coil"
+    },
+    "title": {
+      "text": "Катушки и кремниевая эра"
+    },
+    "description": {
+      "text": "Сотрудничайте с Инженером Бартоном и наладьте производство стальных плит, катушек и кремния."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1650
+  }
+}

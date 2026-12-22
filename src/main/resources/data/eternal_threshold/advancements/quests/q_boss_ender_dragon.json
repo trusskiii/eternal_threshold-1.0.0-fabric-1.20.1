@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:end_heart"
+    },
+    "title": {
+      "text": "Первый босс: Эндер Дракон"
+    },
+    "description": {
+      "text": "Доберитесь до Края и победите Эндер Дракона — его Сердце Края открывает путь ко всему моду."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 700
+  }
+}

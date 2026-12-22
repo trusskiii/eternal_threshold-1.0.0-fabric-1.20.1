@@ -1,0 +1,30 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "450 MP",
+  "craft_time_ticks": 140,
+  "pattern": [
+    "    A",
+    "   A ",
+    "  B  ",
+    " C   ",
+    "D    "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:verdant_jade"
+    },
+    "B": {
+      "item": "eternal_threshold:runic_iron_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:elder_rune"
+    },
+    "D": {
+      "item": "eternal_threshold:twilight_crystal"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:jade_twinblade",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "0 EU",
+  "craft_time_ticks": 60,
+  "pattern": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:raw_aether"
+    },
+    "B": {
+      "item": "eternal_threshold:steel_plate"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:aether_pickaxe",
+    "count": 1
+  }
+}

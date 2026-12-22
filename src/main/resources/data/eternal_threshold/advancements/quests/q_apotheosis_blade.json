@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_elohim",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:eternity_greatsword"
+    },
+    "title": {
+      "text": "Клинок Расколотой Вечности"
+    },
+    "description": {
+      "text": "На Алтаре Апофеоза объедините Бедрок, Сердце Дьявола и Слезу Бога."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 25000
+  }
+}

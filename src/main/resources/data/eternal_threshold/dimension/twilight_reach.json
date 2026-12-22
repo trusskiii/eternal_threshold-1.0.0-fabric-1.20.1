@@ -1,0 +1,11 @@
+{
+  "type": "eternal_threshold:twilight_reach",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:floating_islands",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:end_highlands"
+    }
+  }
+}

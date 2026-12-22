@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_aether_mining",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:brass_gear"
+    },
+    "title": {
+      "text": "Эпоха латуни и пара"
+    },
+    "description": {
+      "text": "Постройте Паровой пресс и изготовьте первые латунные шестерни."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 250
+  }
+}

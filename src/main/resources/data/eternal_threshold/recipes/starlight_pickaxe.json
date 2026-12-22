@@ -1,0 +1,22 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "150 EU",
+  "craft_time_ticks": 80,
+  "pattern": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:starlight_shard"
+    },
+    "B": {
+      "item": "eternal_threshold:steel_plate"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:starlight_pickaxe",
+    "count": 1
+  }
+}

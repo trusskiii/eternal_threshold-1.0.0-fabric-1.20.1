@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_bedrock_armor",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:bedrock_gapple"
+    },
+    "title": {
+      "text": "Великий пир перед финалом"
+    },
+    "description": {
+      "text": "Запаситесь у Повара Пантеона нектаром, амброзией и Бедроковым яблоком Вечности."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 4800
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "120 000 ЭЭ + 35 000 MP",
+  "craft_time_ticks": 560,
+  "pattern": [
+    "       ",
+    "   A   ",
+    "  BCB  ",
+    "  DEF  ",
+    "   B   ",
+    "       ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:celestial_ambrosia"
+    },
+    "B": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "C": {
+      "item": "minecraft:bedrock"
+    },
+    "D": {
+      "item": "eternal_threshold:pantheon_wine"
+    },
+    "E": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "F": {
+      "item": "eternal_threshold:infernal_roast"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_gapple",
+    "count": 2
+  }
+}

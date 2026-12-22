@@ -1,0 +1,27 @@
+{
+  "feature": "eternal_threshold:structure_crimson_soul_catacombs",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 25
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 28
+        },
+        "max_inclusive": {
+          "absolute": 84
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

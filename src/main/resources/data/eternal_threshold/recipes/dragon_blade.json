@@ -1,0 +1,30 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "2 000 MP",
+  "craft_time_ticks": 240,
+  "pattern": [
+    "   A ",
+    "  A  ",
+    " BC  ",
+    " C   ",
+    "D    "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:dragon_scale"
+    },
+    "B": {
+      "item": "eternal_threshold:end_heart"
+    },
+    "C": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "D": {
+      "item": "eternal_threshold:brass_gear"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:dragon_blade",
+    "count": 1
+  }
+}

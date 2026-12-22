@@ -1,0 +1,35 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "160 000 ЭЭ + 40 000 MP",
+  "craft_time_ticks": 720,
+  "pattern": [
+    "       ",
+    "   A   ",
+    "  BCB  ",
+    " DDEDD ",
+    "  BDB  ",
+    "       ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:end_heart"
+    },
+    "B": {
+      "item": "minecraft:bedrock"
+    },
+    "C": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "D": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "E": {
+      "item": "eternal_threshold:illusion_prism"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:abyss_altar",
+    "count": 1
+  }
+}

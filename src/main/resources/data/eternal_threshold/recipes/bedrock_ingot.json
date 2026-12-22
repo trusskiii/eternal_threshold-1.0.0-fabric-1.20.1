@@ -1,0 +1,35 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "85 000 ЭЭ + 15 000 MP",
+  "craft_time_ticks": 360,
+  "pattern": [
+    "       ",
+    "   A   ",
+    "  BCB  ",
+    " ADEDA ",
+    "  BCB  ",
+    "   A   ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:bedrock_dust"
+    },
+    "B": {
+      "item": "minecraft:bedrock"
+    },
+    "C": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "D": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "E": {
+      "item": "eternal_threshold:ashen_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_ingot",
+    "count": 2
+  }
+}

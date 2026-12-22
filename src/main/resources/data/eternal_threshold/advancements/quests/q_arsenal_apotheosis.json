@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_ore_bedrock",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:eternal_totem"
+    },
+    "title": {
+      "text": "Арсенал Апофеоза"
+    },
+    "description": {
+      "text": "Завершите подготовку к финалу: выкуйте Кирку Апофеоза, Небесный лук и Тотем Вечности."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2800
+  }
+}

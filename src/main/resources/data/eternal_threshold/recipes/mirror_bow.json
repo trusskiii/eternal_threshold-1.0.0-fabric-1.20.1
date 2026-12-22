@@ -1,0 +1,35 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "220 000 ЭЭ + 55 000 MP",
+  "craft_time_ticks": 800,
+  "pattern": [
+    "   A   ",
+    "  B C  ",
+    " D  A  ",
+    " E  C  ",
+    "  B A  ",
+    "   A   ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:mirror_shard"
+    },
+    "C": {
+      "item": "minecraft:bedrock"
+    },
+    "D": {
+      "item": "eternal_threshold:illusion_prism"
+    },
+    "E": {
+      "item": "eternal_threshold:singularity_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:mirror_bow",
+    "count": 1
+  }
+}

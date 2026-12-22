@@ -1,0 +1,38 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "400 000 ЭЭ + 100 000 MP",
+  "craft_time_ticks": 1000,
+  "pattern": [
+    " ABBC  ",
+    "A   DB ",
+    "   EA  ",
+    "   A   ",
+    "  B    ",
+    " F     ",
+    "A      "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "B": {
+      "item": "minecraft:bedrock"
+    },
+    "C": {
+      "item": "eternal_threshold:devil_heart"
+    },
+    "D": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "E": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "F": {
+      "item": "eternal_threshold:ashen_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:devil_scythe",
+    "count": 1
+  }
+}

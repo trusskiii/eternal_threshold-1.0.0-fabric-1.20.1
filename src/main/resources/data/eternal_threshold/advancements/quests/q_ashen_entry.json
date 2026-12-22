@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_astral",
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "title": {
+      "text": "Разлом пепла и шлака"
+    },
+    "description": {
+      "text": "Соберите Огненную шестерню и шагните в вулканическое измерение."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1000
+  }
+}

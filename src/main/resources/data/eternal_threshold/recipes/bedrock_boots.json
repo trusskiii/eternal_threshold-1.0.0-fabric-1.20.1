@@ -1,0 +1,29 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "140 000 ЭЭ + 35 000 MP",
+  "craft_time_ticks": 640,
+  "pattern": [
+    "       ",
+    "       ",
+    " A   A ",
+    " B   B ",
+    "CA   AC",
+    "BB   BB",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "B": {
+      "item": "minecraft:bedrock"
+    },
+    "C": {
+      "item": "eternal_threshold:ashen_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_boots",
+    "count": 1
+  }
+}

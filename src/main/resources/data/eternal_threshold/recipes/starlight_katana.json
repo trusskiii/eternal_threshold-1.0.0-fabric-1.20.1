@@ -1,0 +1,28 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "220 EU",
+  "craft_time_ticks": 100,
+  "pattern": [
+    "  A",
+    " AB",
+    "CD "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:starlight_shard"
+    },
+    "B": {
+      "item": "eternal_threshold:raw_aether"
+    },
+    "C": {
+      "item": "eternal_threshold:steel_plate"
+    },
+    "D": {
+      "item": "eternal_threshold:aether_shard"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:starlight_katana",
+    "count": 1
+  }
+}

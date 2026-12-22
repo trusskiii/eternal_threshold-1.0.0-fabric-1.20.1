@@ -1,0 +1,33 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "32 000 ЭЭ",
+  "craft_time_ticks": 440,
+  "pattern": [
+    "  A  ",
+    " BAB ",
+    "  C  ",
+    " DED ",
+    "     "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:mirror_shard"
+    },
+    "B": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "C": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "D": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "E": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:mirror_altar",
+    "count": 1
+  }
+}

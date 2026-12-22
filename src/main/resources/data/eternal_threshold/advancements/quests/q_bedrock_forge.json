@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_mirror_archon",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "title": {
+      "text": "Кузня Первородного Бедрока 7×7"
+    },
+    "description": {
+      "text": "Возведите главный верстак мода в Забытом Пантеоне и отлейте первые слитки бедрока."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 3800
+  }
+}

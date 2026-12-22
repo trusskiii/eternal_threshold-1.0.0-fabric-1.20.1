@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_pickaxe_runic",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:twilight_crystal"
+    },
+    "title": {
+      "text": "Охотник Сумерек"
+    },
+    "description": {
+      "text": "Наберите Сумеречных кристаллов и натяните Лук, пробивающий теневую броню."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 600
+  }
+}

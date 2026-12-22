@@ -1,0 +1,38 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "250 000 ЭЭ + 65 000 MP",
+  "craft_time_ticks": 900,
+  "pattern": [
+    "       ",
+    " AB BA ",
+    "CBDEDBC",
+    " ABABA ",
+    "  BFB  ",
+    "  ABA  ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:bedrock"
+    },
+    "B": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:quantum_circuit"
+    },
+    "D": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "E": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "eternal_threshold:ashen_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_chestplate",
+    "count": 1
+  }
+}

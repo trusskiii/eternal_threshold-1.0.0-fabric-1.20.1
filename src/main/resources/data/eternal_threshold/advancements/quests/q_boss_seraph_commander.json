@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_devil_scythe",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:seraph_feather"
+    },
+    "title": {
+      "text": "Испытание Архистратига Гавриила"
+    },
+    "description": {
+      "text": "Прежде чем бросить вызов Богу Элохиму, победите главу небесного воинства на Алтаре Семи Печатей."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 9500
+  }
+}

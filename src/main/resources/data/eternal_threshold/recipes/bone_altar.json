@@ -1,0 +1,36 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "4 500 MP",
+  "craft_time_ticks": 320,
+  "pattern": [
+    " ABA ",
+    " CDC ",
+    "  E  ",
+    " FDF ",
+    "     "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:dragon_scale"
+    },
+    "B": {
+      "item": "eternal_threshold:ashen_core"
+    },
+    "C": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "D": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "E": {
+      "item": "eternal_threshold:runic_essence"
+    },
+    "F": {
+      "item": "eternal_threshold:brass_gear"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bone_altar",
+    "count": 1
+  }
+}

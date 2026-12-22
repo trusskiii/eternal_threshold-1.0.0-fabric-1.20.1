@@ -1,0 +1,32 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "150 000 ЭЭ + 40 000 MP",
+  "craft_time_ticks": 700,
+  "pattern": [
+    "       ",
+    "  ABA  ",
+    " CCDCC ",
+    " A   A ",
+    " C   C ",
+    "       ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:bedrock"
+    },
+    "B": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "C": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "D": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bedrock_helmet",
+    "count": 1
+  }
+}

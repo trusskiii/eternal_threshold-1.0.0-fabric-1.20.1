@@ -1,0 +1,35 @@
+{
+  "type": "eternal_threshold:bedrock_forging",
+  "energy_cost": "95 000 MP + 150 000 ЭЭ",
+  "craft_time_ticks": 480,
+  "pattern": [
+    "       ",
+    "       ",
+    "   A   ",
+    "  BCD  ",
+    "   E   ",
+    "       ",
+    "       "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:seraph_feather"
+    },
+    "B": {
+      "item": "eternal_threshold:mirror_honey"
+    },
+    "C": {
+      "item": "eternal_threshold:celestial_essence"
+    },
+    "D": {
+      "item": "eternal_threshold:lunar_tea"
+    },
+    "E": {
+      "item": "eternal_threshold:pantheon_wine"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:celestial_ambrosia",
+    "count": 3
+  }
+}

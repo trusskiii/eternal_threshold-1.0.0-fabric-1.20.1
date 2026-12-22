@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_abyss_devourer",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "title": {
+      "text": "Облачение титанов"
+    },
+    "description": {
+      "text": "Скуйте все четыре элемента Бедроковой брони Вечности."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 4600
+  }
+}

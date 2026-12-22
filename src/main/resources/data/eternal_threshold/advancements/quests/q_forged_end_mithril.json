@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_forged_nether_ores",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:void_mithril_ingot"
+    },
+    "title": {
+      "text": "Цитадели и руды Края"
+    },
+    "description": {
+      "text": "Поднимитесь к парящим Цитаделям Мифрила Бездны, чтобы собрать мифриловый бур, катану и подготовиться к хронитевой руде."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1400
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_quantum_synth",
+  "display": {
+    "icon": {
+      "item": "minecraft:bedrock"
+    },
+    "title": {
+      "text": "Невозможное стало возможным"
+    },
+    "description": {
+      "text": "Соберите Молот Дробления Бедрока и добудьте первые блоки основания мира."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2800
+  }
+}

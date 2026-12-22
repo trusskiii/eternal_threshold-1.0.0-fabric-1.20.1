@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_alchemy_cauldron",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:moon_silver"
+    },
+    "title": {
+      "text": "Шёпот древней чащи"
+    },
+    "description": {
+      "text": "Освободите Коронованную Поляну от безумия Сильвары."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 900
+  }
+}

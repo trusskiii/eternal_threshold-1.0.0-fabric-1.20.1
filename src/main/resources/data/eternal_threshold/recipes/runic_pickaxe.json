@@ -1,0 +1,22 @@
+{
+  "type": "eternal_threshold:alchemy_brewing",
+  "energy_cost": "200 MP",
+  "craft_time_ticks": 100,
+  "pattern": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:runic_iron_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:elder_rune"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:runic_pickaxe",
+    "count": 1
+  }
+}

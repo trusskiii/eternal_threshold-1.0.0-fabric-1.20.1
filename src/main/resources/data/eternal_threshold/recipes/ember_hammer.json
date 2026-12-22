@@ -1,0 +1,28 @@
+{
+  "type": "eternal_threshold:steam_pressing",
+  "energy_cost": "650 EU",
+  "craft_time_ticks": 160,
+  "pattern": [
+    "ABA",
+    "CDC",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:ember_ruby"
+    },
+    "B": {
+      "item": "eternal_threshold:ashen_titanium_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:steel_plate"
+    },
+    "D": {
+      "item": "eternal_threshold:ashen_core"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:ember_hammer",
+    "count": 1
+  }
+}

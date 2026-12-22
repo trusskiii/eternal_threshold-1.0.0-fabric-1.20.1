@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_boss_slag",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:leviathan_skull"
+    },
+    "title": {
+      "text": "Ритуал Костяного Алтаря"
+    },
+    "description": {
+      "text": "Откройте Костяную Пустошь, возведите Костяной Алтарь и сразите Левиафана."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2400
+  }
+}

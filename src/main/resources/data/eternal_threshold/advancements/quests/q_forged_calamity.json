@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_forged_end_mithril",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:calamity_blade"
+    },
+    "title": {
+      "text": "Сталь Катастрофы и Орихалк"
+    },
+    "description": {
+      "text": "Соедините все редкие руды кампании, чтобы выковать Клинок Катастрофы и Жезл Абсолютного Предела."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2600
+  }
+}

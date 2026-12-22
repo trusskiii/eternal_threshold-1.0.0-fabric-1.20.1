@@ -1,0 +1,27 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "1 200 MP",
+  "craft_time_ticks": 160,
+  "pattern": [
+    "     ",
+    " AAA ",
+    " BCB ",
+    " AAA ",
+    "     "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:aether_shard"
+    },
+    "B": {
+      "item": "eternal_threshold:brass_gear"
+    },
+    "C": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:runic_alloy",
+    "count": 2
+  }
+}

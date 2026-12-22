@@ -1,0 +1,31 @@
+{
+  "type": "eternal_threshold:alchemy_brewing",
+  "energy_cost": "900 MP",
+  "craft_time_ticks": 320,
+  "pattern": [
+    " A ",
+    "BCD",
+    " E "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:celestial_essence"
+    },
+    "B": {
+      "item": "eternal_threshold:mirror_honey"
+    },
+    "C": {
+      "item": "eternal_threshold:pantheon_wine"
+    },
+    "D": {
+      "item": "eternal_threshold:seraph_feather"
+    },
+    "E": {
+      "item": "eternal_threshold:aether_shard"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:divine_nectar",
+    "count": 2
+  }
+}

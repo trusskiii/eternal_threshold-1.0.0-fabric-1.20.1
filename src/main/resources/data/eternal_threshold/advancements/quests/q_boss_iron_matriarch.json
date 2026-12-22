@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_electronics_age",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:silicon_wafer"
+    },
+    "title": {
+      "text": "Падение Железной Матриарх"
+    },
+    "description": {
+      "text": "Пробудите Алтарь Плавильни и остановите королеву заводских автоматонов."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2100
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "eternal_threshold:quests/q_steam_press",
+  "display": {
+    "icon": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "title": {
+      "text": "Рунный верстак 5×5"
+    },
+    "description": {
+      "text": "Возведите расширенный верстак и выкуйте Клинок Драконьего Дыхания."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 350
+  }
+}

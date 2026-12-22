@@ -1,0 +1,36 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "4 800 EU",
+  "craft_time_ticks": 500,
+  "pattern": [
+    " ABA ",
+    " CDC ",
+    "  E  ",
+    "  F  ",
+    "  E  "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:celestial_essence"
+    },
+    "B": {
+      "item": "eternal_threshold:bedrock_ingot"
+    },
+    "C": {
+      "item": "eternal_threshold:pantheon_seal"
+    },
+    "D": {
+      "item": "eternal_threshold:singularity_core"
+    },
+    "E": {
+      "item": "eternal_threshold:runic_alloy"
+    },
+    "F": {
+      "item": "eternal_threshold:steel_plate"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:celestial_halberd",
+    "count": 1
+  }
+}

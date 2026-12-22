@@ -1,0 +1,30 @@
+{
+  "type": "eternal_threshold:quantum_synthesis",
+  "energy_cost": "4 500 EU",
+  "craft_time_ticks": 280,
+  "pattern": [
+    "    A",
+    "   A ",
+    "  B  ",
+    " CA  ",
+    "D    "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:void_mithril_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:plasma_core"
+    },
+    "C": {
+      "item": "eternal_threshold:silicon_wafer"
+    },
+    "D": {
+      "item": "eternal_threshold:runic_alloy"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:mithril_katana",
+    "count": 1
+  }
+}

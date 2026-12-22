@@ -1,0 +1,27 @@
+{
+  "type": "eternal_threshold:runic_crafting",
+  "energy_cost": "5 000 MP",
+  "craft_time_ticks": 360,
+  "pattern": [
+    " ABA ",
+    " ACA ",
+    "  A  ",
+    "     ",
+    "     "
+  ],
+  "key": {
+    "A": {
+      "item": "eternal_threshold:bone_ingot"
+    },
+    "B": {
+      "item": "eternal_threshold:leviathan_skull"
+    },
+    "C": {
+      "item": "eternal_threshold:runic_alloy"
+    }
+  },
+  "result": {
+    "item": "eternal_threshold:bone_shield",
+    "count": 1
+  }
+}
